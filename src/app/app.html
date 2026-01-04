@@ -11,8 +11,17 @@
           <a class="nav-link" routerLink="/" routerLinkActive="active"
              [routerLinkActiveOptions]="{exact: true}">Inicio</a>
         </li>
+        <li class="nav-item" >
+          <a class="nav-link" routerLink="/cart" routerLinkActive="active">Carrito <span class="badge bg-primary rounded-pill">{{ cartItems.length }}</span></a>
+        </li>
         <li class="nav-item">
           <a class="nav-link" routerLink="/suscripcion" routerLinkActive="active">Login</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about" routerLinkActive="active">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active">Contacto</a>
         </li>
 
       </ul>
@@ -20,7 +29,7 @@
   </div>
 </nav>
 <main class="main">
-  <div class="container text-center mt-4">
+  <div class="container text-center">
     <div class="row">
       <div class="col">
         <router-outlet/>

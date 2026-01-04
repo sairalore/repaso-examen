@@ -1,0 +1,35 @@
+.suggestions {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 40px;
+}
+
+.suggestion-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #495057;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.suggestion-link:hover {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-link i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.suggestion-link span {
+  font-weight: 500;
+}
