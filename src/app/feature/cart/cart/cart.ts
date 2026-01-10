@@ -45,7 +45,7 @@ export class Cart implements OnInit, OnChanges, OnDestroy{
 
   checkout(): void {
     if (this.librosSeleccionados.length > 0) {
-      this.router.navigate(['checkout']);
+      this.router.navigate(['bookCheckout']);
     } else {
       alert('Tu carrito está vacío. ¡Añade libros antes de proceder!');
     }

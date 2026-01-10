@@ -8,6 +8,7 @@ import {Contact} from './feature/contact/contact/contact';
 import {About} from './feature/about/about/about';
 import {Mailing} from './feature/contact/mailing/mailing';
 import {Mapping} from './feature/contact/mapping/mapping';
+import {BookCheckout} from './feature/book/book-checkout/book-checkout';
 
 export const routes: Routes = [
   {path: '', component: Home},
@@ -20,7 +21,8 @@ export const routes: Routes = [
   {path: 'notFound', component: NotFound},
   {path: 'cartPathParam/:id', component: Cart},
   {path: 'cart', component: Cart},
-  {path:'bookCardList', component: BookCardList},
+  {path: 'bookCardList', component: BookCardList},
+  {path: 'bookCheckout', component: BookCheckout},
   {path: 'suscripcion', component: Suscripcion},
   {path: '**', redirectTo:'notFound'},
 ];
